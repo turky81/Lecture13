@@ -19,7 +19,7 @@ A modern Food Delivery UI built with Flutter using a clean and scalable architec
 
 ### Home Screen
 
-![Home](lib\assets\images\Screenshot.jpg)
+![Home](https://i.postimg.cc/zvD9FTcw/Screenshot.jpg)
 
 ### Categories
 
