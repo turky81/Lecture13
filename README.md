@@ -1,189 +1,81 @@
-# 🍔 Food Delivery App
+# 🥬 Nectar Grocery App
 
-A modern Food Delivery UI built with Flutter using a clean and scalable architecture.
-
-## ✨ Features
-
-- Modern Food Delivery Design
-- Responsive UI
-- Clean Architecture Structure
-- Reusable Widgets
-- Custom Theme System
-- Network Images Support
-- Easy Asset Management
-- Ready for API Integration
+A modern Flutter grocery UI application built with clean architecture and reusable components.
 
 ---
 
-## 📱 Screenshots
+# 📱 Screens Included
 
-### Home Screen
-
-![Home](https://i.postimg.cc/zvD9FTcw/Screenshot.jpg)
-
-### Categories
-
-![Categories](https://i.postimg.cc/8krZ6JY3/pngtree-making-really-italian-margherita-pizza-the-is-come-back-from-oven-image-16167328.jpg)
-
-### Restaurant Details
-
-![Restaurant Details](https://i.postimg.cc/8krZ6JY3/pngtree-making-really-italian-margherita-pizza-the-is-come-back-from-oven-image-16167328.jpg)
-
-### Cart
-
-![Cart](https://i.postimg.cc/8krZ6JY3/pngtree-making-really-italian-margherita-pizza-the-is-come-back-from-oven-image-16167328.jpg)
+- Splash Screen
+- Welcome Screen
+- Login Screen
+- Sign Up Screen
+- Profile Screen
 
 ---
 
-## 📂 Project Structure
+# ✨ Features
 
-```text
+✅ Clean Folder Structure  
+✅ Reusable Widgets  
+✅ Custom Theme  
+✅ Responsive UI  
+✅ Named Routes Navigation  
+✅ Clean Code  
+✅ Easy To Scale  
+✅ Professional UI Design
+
+---
+
+# 📂 Project Structure
+
+```bash
 lib/
-│
-├── main.dart
 │
 ├── core/
 │   ├── constants/
+│   │   ├── app_assets.dart
 │   │   ├── app_colors.dart
-│   │   ├── app_images.dart
 │   │   └── app_strings.dart
+│   │
+│   ├── routes/
+│   │   └── app_routes.dart
 │   │
 │   ├── theme/
 │   │   └── app_theme.dart
 │   │
 │   └── widgets/
-│       ├── category_item.dart
-│       ├── restaurant_card.dart
-│       ├── custom_search_field.dart
-│       └── section_header.dart
+│       ├── custom_button.dart
+│       ├── custom_logo.dart
+│       └── custom_textfield.dart
 │
 ├── features/
-│   └── home/
+│   ├── splash/
+│   │   └── presentation/
+│   │       └── splash_screen.dart
+│   │
+│   ├── onboarding/
+│   │   └── presentation/
+│   │       └── welcome_screen.dart
+│   │
+│   ├── auth/
+│   │   ├── presentation/
+│   │   │   ├── login_screen.dart
+│   │   │   └── signup_screen.dart
+│   │   │
+│   │   └── widgets/
+│   │       └── auth_header.dart
+│   │
+│   └── profile/
 │       └── presentation/
-│           └── pages/
-│               └── home_page.dart
+│           └── profile_screen.dart
 │
-└── assets/
-    ├── images/
-    └── icons/
+└── main.dart
 ```
 
 ---
 
-## 🎨 Theme Management
-
-The application uses a centralized theme system.
-
-```dart
-theme: AppTheme.lightTheme
-```
-
-Theme file location:
-
-```text
-lib/core/theme/app_theme.dart
-```
-
----
-
-## 🖼 Assets
-
-### Images
-
-```text
-assets/images/
-```
-
-### Icons
-
-```text
-assets/icons/
-```
-
-Register assets in:
-
-```yaml
-flutter:
-  assets:
-    - assets/images/
-    - assets/icons/
-```
-
----
-
-## 🚀 Getting Started
-
-### Install Dependencies
-
-```bash
-flutter pub get
-```
-
-### Run Application
-
-```bash
-flutter run
-```
-
-### Build APK
-
-```bash
-flutter build apk --release
-```
-
----
-
-## 📦 Dependencies
-
-```yaml
-dependencies:
-  flutter:
-    sdk: flutter
-
-  cached_network_image:
-  flutter_svg:
-  google_fonts:
-```
-
----
-
-## 🌐 Temporary Images
-
-Current implementation uses temporary network images.
-
-Example:
-
-```dart
-Image.network(
-  'https://picsum.photos/600/300',
-)
-```
-
-Replace them later with local assets:
-
-```dart
-Image.asset(
-  AppImages.restaurant1,
-)
-```
-
----
-
-## 🔮 Future Improvements
-
-- Authentication
-- Firebase Integration
-- REST API Integration
-- Favorites System
-- Search Functionality
-- Cart Management
-- Checkout Flow
-- Payment Gateway
-- Dark Mode
-
----
-
-## 👨‍💻 Developed With
+# 🛠 Technologies Used
 
 - Flutter
 - Dart
@@ -191,6 +83,104 @@ Image.asset(
 
 ---
 
-## ⭐ Support
+# 📦 Packages
 
-If you like this project, don't forget to give it a star.
+```yaml
+dependencies:
+  flutter:
+    sdk: flutter
+
+  google_fonts: ^6.2.1
+  flutter_svg: ^2.0.10
+```
+
+---
+
+# 🚀 Getting Started
+
+## 1️⃣ Clone Repository
+
+```bash
+git clone https://github.com/your-username/nectar_app.git
+```
+
+---
+
+## 2️⃣ Open Project
+
+```bash
+cd nectar_app
+```
+
+---
+
+## 3️⃣ Install Dependencies
+
+```bash
+flutter pub get
+```
+
+---
+
+## 4️⃣ Run Application
+
+```bash
+flutter run
+```
+
+---
+
+# 📸 Screenshots
+
+| Splash | Welcome |
+|--------|----------|
+| ![](assets/images/splash.png) | ![](assets/images/welcome.png) |
+
+| Login | Signup |
+|--------|----------|
+| ![](assets/images/login.png) | ![](assets/images/signup.png) |
+
+| Profile |
+|----------|
+| ![](assets/images/myprofile.png) |
+
+---
+
+# 🎨 UI Design
+
+Modern grocery application inspired by clean mobile UI concepts with smooth user experience and reusable widgets.
+
+---
+
+# 🧠 Best Practices Used
+
+- Feature Based Structure
+- Reusable Components
+- Centralized Theme
+- Constants Management
+- Clean Navigation
+- Separation Of Concerns
+
+---
+
+# 📌 Future Improvements
+
+- Firebase Authentication
+- API Integration
+- State Management
+- Dark Mode
+- Localization
+- Animations
+- Bottom Navigation
+
+---
+
+# 👨‍💻 Developer
+
+Mohamed Turky
+
+---
+
+# ⭐ If you like this project
+
+Give it a star on GitHub ⭐
